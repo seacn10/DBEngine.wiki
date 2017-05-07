@@ -3,13 +3,14 @@
 最近在开发一款游戏，在开发过程中为了实现一些功能，研究了一下前人的代码，此代码用到了一些技术点总结如下：
 
 ### 1.COM：更好的C++，自定义IUnknownEx接口，并提供接口查询和释放对象两个接口函数，代码如下：
-interface IUnknownEx
+`interface IUnknownEx
 {
 	//释放对象
 	virtual VOID Release() = NULL;
 	//接口查询
 	virtual VOID * QueryInterface(REFGUID Guid, DWORD dwQueryVer) = NULL;
 };
+`
 自定义的类继承此接口，并在自己类中实现以上两个接口。
 
 ### ## 2.模板类：为批量创建组件提供了便利的方式，提供加载模块，获取接口函数，定义如下：
